@@ -7,7 +7,19 @@
 <img width="99" height="57" alt="tumblr_6974ba5ada454236d45b1b543f7c5068_08faf48b_100" src="https://github.com/user-attachments/assets/dd6d9bcf-3a12-4fca-8eb6-575cc5eee352" />
 <img width="99" height="57" alt="tumblr_4e2dcda74b331e674b53e193db3479e8_92302b33_100" src="https://github.com/user-attachments/assets/9715734f-f811-443a-923b-340435c7fed3" />
 
-<img width="527" height="815" alt="tumblr_67a1fad21ba3058c59508e465edda810_e18e415d_640" src="https://github.com/user-attachments/assets/3d0856f5-351c-45ee-ac9a-99fd3fa8c810" />
+<p align=center>Hello , I am A.B.A or Yvette .
+
+<p align=center>I am usually seen at docks, sonic area or doing regiwork .
+
+<p align=center>please only use it/its for me , it is comforting
+
+<p align=center>shoutouts to my favoomfs
+
+<p align=center>beans : you're amazing and im glad i met you bro you're awesome sauce
+
+<p align=center>amy : you are the best person i've met on pony town ever
+
+<p align=center>pebbles : how many pebbles ?
 
 <img width="1680" height="936" alt="tumblr_9cf67339918117d372c5115da97971b7_3294b63d_2048" src="https://github.com/user-attachments/assets/5391353e-4526-4602-aeb2-4385f749aac6" />
 
